@@ -1,0 +1,30 @@
+package tc_22;
+
+import java.time.Duration;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
+
+public class Try_To_Do_Diff_Senario_Auto_Suggestion_Dropdown {
+
+	public static void main(String[] args) throws InterruptedException {
+	
+		WebDriver driver = new ChromeDriver();
+		
+		driver.manage().window().maximize();
+		
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(15));
+		
+		driver.get("https://www.flipkart.com/");
+		
+		driver.findElement(By.name("q")).sendKeys("puma");
+		Thread.sleep(2000);
+		
+		driver.findElement(By.xpath("//div[contains(text(),'in Men’s Slippers & Flip Flops')]")).click();
+		
+		
+
+	}
+
+}
